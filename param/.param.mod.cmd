@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/param/param.mod := printf '%s\n'   param.o | awk '!x[$$0]++ { print("/home/jacky/rockchip/lubancat/modules/param/"$$0) }' > /home/jacky/rockchip/lubancat/modules/param/param.mod
