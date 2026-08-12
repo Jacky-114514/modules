@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/interrept/modules.order := {   echo /home/jacky/rockchip/lubancat/modules/interrept/interrept.ko; :; } > /home/jacky/rockchip/lubancat/modules/interrept/modules.order

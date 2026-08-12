@@ -9,15 +9,7 @@
 #include <linux/device.h>
 
 #include <linux/uaccess.h>
-
-static dev_t dev_num;
-
-struct cdev cdev;
-
-struct class *class;
-struct device *device;
-
-static char kbuf[32] = "Assume this is a register data";
+#include <linux/miscdevice.h>
 
 static int fops_open (struct inode * inode, struct file * filp) {
     printk("opening\n");
@@ -25,13 +17,6 @@ static int fops_open (struct inode * inode, struct file * filp) {
 }
 
 static ssize_t fops_read (struct file * filp, char __user *buf, size_t size, loff_t *ops) {
-    
-
-    if (copy_to_user(buf, kbuf, strlen(kbuf)) != 0) {
-        printk("copy_to_user error\n");
-        return -1;
-    }
-
     printk("read success\n");
 
     return 0;
@@ -39,14 +24,6 @@ static ssize_t fops_read (struct file * filp, char __user *buf, size_t size, lof
 
 static ssize_t fops_write (struct file *filp, const char __user *buf, size_t size, loff_t *ops) {
 
-    printk("starting fops_write\n");
-    memset(kbuf, 0, sizeof(kbuf));
-
-    if (copy_from_user(kbuf, buf, size) != 0) {
-        printk("copy_from_user error!\n");
-    }
-    
-    printk("kbuf is: %s\n", kbuf);
     return 0;
 }
 
@@ -63,39 +40,26 @@ struct file_operations fops = {
     .release = fops_release,
 };
 
+struct miscdevice mdev = {
+    .fops = &fops,
+    .name = "misc_device",
+    .minor = MISC_DYNAMIC_MINOR,
+};
 
 static int __init chardev_init(void)
 {
 
     int ret;
 
-    ret = alloc_chrdev_region(&dev_num, 0, 1, "chardev_alloc");
+    ret = misc_register(&mdev);
 
-    if (ret < 0) {
-        printk("alloc register char_dev failed!\n");
-    }
-
-    printk("major:%d, minor:%d", MAJOR(dev_num), MINOR(dev_num));
-    printk("alloc_chrdev_region is ok\n");
-
-    cdev.owner = THIS_MODULE;
-    cdev_init(&cdev, &fops);
-
-    cdev_add(&cdev, dev_num, 1);
-
-    class = class_create(THIS_MODULE, "test_calss");
-    device = device_create(class, NULL, dev_num, NULL, "test_device");
 
     return 0;   
 }
 
 static void __exit chardev_exit(void)
 {
-    cdev_del(&cdev);
-    unregister_chrdev_region(dev_num, 1);
-
-    device_destroy(class, dev_num);
-    class_destroy(class);
+    misc_deregister(&mdev);
     
     printk("Goodbye!\n");
 }

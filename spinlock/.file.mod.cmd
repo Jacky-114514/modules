@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/ATMOIC/file.mod := printf '%s\n'   file.o | awk '!x[$$0]++ { print("/home/jacky/rockchip/lubancat/modules/ATMOIC/"$$0) }' > /home/jacky/rockchip/lubancat/modules/ATMOIC/file.mod

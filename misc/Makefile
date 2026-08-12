@@ -1,8 +1,8 @@
-obj-m += file.o
+obj-m += misc.o
 KDIR := /home/jacky/rockchip/lubancat/LubanCat_Linux_Generic_SDK/kernel-6.1
 PWD ?= $(shell pwd)
 
 all:
 	make -C $(KDIR) M=$(PWD) modules
 clean:
-	rm -f *.ko *.o *.mod.c *.symvers *.order *.mod
+	rm -f *.ko *.o *.mod.c *.symvers *.order *.mod .file* .modules* .Module*

@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/msic/misc.mod := printf '%s\n'   misc.o | awk '!x[$$0]++ { print("/home/jacky/rockchip/lubancat/modules/msic/"$$0) }' > /home/jacky/rockchip/lubancat/modules/msic/misc.mod

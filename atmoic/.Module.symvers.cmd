@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/ATMOIC/Module.symvers :=  sed 's/ko$$/o/'  /home/jacky/rockchip/lubancat/modules/ATMOIC/modules.order | scripts/mod/modpost       -o /home/jacky/rockchip/lubancat/modules/ATMOIC/Module.symvers -e -i Module.symvers -T - 
