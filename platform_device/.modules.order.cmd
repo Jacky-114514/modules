@@ -1,1 +1,1 @@
-cmd_/home/jacky/rockchip/lubancat/modules/helloworld/modules.order := {   echo /home/jacky/rockchip/lubancat/modules/helloworld/helloworld.ko; :; } > /home/jacky/rockchip/lubancat/modules/helloworld/modules.order
+cmd_/home/jacky/rockchip/lubancat/modules/platform_device/modules.order := {   echo /home/jacky/rockchip/lubancat/modules/platform_device/platform_device.ko; :; } > /home/jacky/rockchip/lubancat/modules/platform_device/modules.order

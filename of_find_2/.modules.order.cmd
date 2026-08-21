@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/of_find_2/modules.order := {   echo /home/jacky/rockchip/lubancat/modules/of_find_2/of_find.ko; :; } > /home/jacky/rockchip/lubancat/modules/of_find_2/modules.order

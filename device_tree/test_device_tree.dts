@@ -1,0 +1,34 @@
+/dts-v1/;
+/ {
+    model = "This is my device tree"; 
+    #address-cells = <2>;
+    #size-cells = <1>;
+
+    chosen {
+		bootargs="root=/dev/nfs rw nfsroot=192.168.1.1 console=ttyS0,115200";
+	};
+
+    aliases {
+        led1 = &led;
+    };
+
+    gpio0: gpio@114514 {
+        compatible = "irq_test";
+        #address-cells = <2>;
+        #size-cells = <1>;
+        interrupt-controller;
+        #interrupt-cells = <2>;
+        reg = <0x27320004 0x2732000C 0x04>;
+    };
+
+    gpio_moniter: monitor {
+        interrupt-parent = <&gpio0>;
+        interrupts = <17 0>;
+    };
+
+    led:gpio@27320004 {
+        compatible = "led_test";
+        reg = <0x27320004 0x2732000C 0x04>;
+        status = "okay";
+    };
+};

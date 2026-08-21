@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/platform_driver_irq/platform_driver_irq.mod := printf '%s\n'   platform_driver_irq.o | awk '!x[$$0]++ { print("/home/jacky/rockchip/lubancat/modules/platform_driver_irq/"$$0) }' > /home/jacky/rockchip/lubancat/modules/platform_driver_irq/platform_driver_irq.mod

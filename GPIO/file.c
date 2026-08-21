@@ -11,8 +11,8 @@
 #include <linux/uaccess.h>
 #include <linux/io.h>
 
-#define GPIO0_C1_DDR 0x2732000C
 #define GPIO0_C1_DR 0X27320004
+#define GPIO0_C1_DDR 0x2732000C
 
 struct test_device {
     dev_t dev_num;

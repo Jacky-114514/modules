@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/of_find/of_find.mod := printf '%s\n'   of_find.o | awk '!x[$$0]++ { print("/home/jacky/rockchip/lubancat/modules/of_find/"$$0) }' > /home/jacky/rockchip/lubancat/modules/of_find/of_find.mod

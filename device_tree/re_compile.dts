@@ -1,0 +1,36 @@
+/dts-v1/;
+
+/ {
+	model = "This is my device tree";
+	#address-cells = <0x02>;
+	#size-cells = <0x01>;
+
+	chosen {
+		bootargs = "root=/dev/nfs rw nfsroot=192.168.1.1 console=ttyS0,115200";
+	};
+
+	aliases {
+		led1 = "/gpio@27320004";
+	};
+
+	node1 {
+		#address-cells = <0x02>;
+		#size-cells = <0x01>;
+
+		node1-child@114514 {
+			reg = <0x27320004 0x2732000c 0x04>;
+		};
+	};
+
+	node2 {
+
+		node1-child {
+		};
+	};
+
+	gpio@27320004 {
+		compatible = "led_test";
+		reg = <0x27320004 0x2732000c 0x04>;
+		status = "okay";
+	};
+};

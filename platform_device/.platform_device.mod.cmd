@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/platform_device/platform_device.mod := printf '%s\n'   platform_device.o | awk '!x[$$0]++ { print("/home/jacky/rockchip/lubancat/modules/platform_device/"$$0) }' > /home/jacky/rockchip/lubancat/modules/platform_device/platform_device.mod

@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/dts_device/dts_device.mod := printf '%s\n'   dts_device.o | awk '!x[$$0]++ { print("/home/jacky/rockchip/lubancat/modules/dts_device/"$$0) }' > /home/jacky/rockchip/lubancat/modules/dts_device/dts_device.mod

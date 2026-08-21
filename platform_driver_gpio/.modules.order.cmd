@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/platform_driver_gpio/modules.order := {   echo /home/jacky/rockchip/lubancat/modules/platform_driver_gpio/platform_driver_gpio.ko; :; } > /home/jacky/rockchip/lubancat/modules/platform_driver_gpio/modules.order

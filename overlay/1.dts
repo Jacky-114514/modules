@@ -1,0 +1,16 @@
+/dts-v1/;
+
+/ {
+
+	fragment@0 {
+		target-path = "/topeet";
+
+		__overlay__ {
+
+			test_led2 {
+				compatible = "test_led2";
+				reg = <0x27320004 0x04 0x2732000c 0x04>;
+			};
+		};
+	};
+};

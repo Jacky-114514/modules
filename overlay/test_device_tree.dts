@@ -1,0 +1,10 @@
+/dts-v1/;
+/plugin/;
+
+&topeet {
+    test_led2 {
+			compatible = "test_led2";
+			reg = <0X27320004 0x4>,
+				  <0x2732000C 0x4>;
+	};
+};

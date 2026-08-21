@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/platform_driver_gpio/platform_driver_gpio.mod := printf '%s\n'   platform_driver_gpio.o | awk '!x[$$0]++ { print("/home/jacky/rockchip/lubancat/modules/platform_driver_gpio/"$$0) }' > /home/jacky/rockchip/lubancat/modules/platform_driver_gpio/platform_driver_gpio.mod

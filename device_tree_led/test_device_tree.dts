@@ -1,0 +1,14 @@
+/dts-v1/;
+
+/include/ "dt-bindings/pinctrl/rockchip.h"
+/include/ "dt-bindings/interrupt-controller/irq.h"
+
+/ {
+    model = "This is my device tree"; 
+    
+    led:led@1 {
+        compatible = "test_led";
+        data-gpio = <&gpio0 RK_PC1 GPIO_ACTIVE_HIGH>;
+    }
+
+};
