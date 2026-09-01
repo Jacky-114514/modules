@@ -1,1 +1,0 @@
-cmd_/home/jacky/rockchip/lubancat/modules/helloworld/modules.order := {   echo /home/jacky/rockchip/lubancat/modules/helloworld/helloworld.ko; :; } > /home/jacky/rockchip/lubancat/modules/helloworld/modules.order

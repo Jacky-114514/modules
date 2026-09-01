@@ -1,1 +1,0 @@
-cmd_/home/jacky/rockchip/lubancat/modules/DEV_T/dev_t.mod := printf '%s\n'   dev_t.o | awk '!x[$$0]++ { print("/home/jacky/rockchip/lubancat/modules/DEV_T/"$$0) }' > /home/jacky/rockchip/lubancat/modules/DEV_T/dev_t.mod

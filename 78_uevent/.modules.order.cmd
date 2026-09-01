@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/78_uevent/modules.order := {   echo /home/jacky/rockchip/lubancat/modules/78_uevent/uevent.ko; :; } > /home/jacky/rockchip/lubancat/modules/78_uevent/modules.order

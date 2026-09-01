@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/77_driver/my_device.mod := printf '%s\n'   my_device.o | awk '!x[$$0]++ { print("/home/jacky/rockchip/lubancat/modules/77_driver/"$$0) }' > /home/jacky/rockchip/lubancat/modules/77_driver/my_device.mod

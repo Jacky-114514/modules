@@ -1,1 +1,0 @@
-cmd_/home/jacky/rockchip/lubancat/modules/interrept/interrept.mod := printf '%s\n'   interrept.o | awk '!x[$$0]++ { print("/home/jacky/rockchip/lubancat/modules/interrept/"$$0) }' > /home/jacky/rockchip/lubancat/modules/interrept/interrept.mod

@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/77_driver/modules.order := {   echo /home/jacky/rockchip/lubancat/modules/77_driver/my_driver.ko; :; } > /home/jacky/rockchip/lubancat/modules/77_driver/modules.order

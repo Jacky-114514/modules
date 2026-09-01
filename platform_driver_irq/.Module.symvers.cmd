@@ -1,1 +1,0 @@
-cmd_/home/jacky/rockchip/lubancat/modules/platform_driver_irq/Module.symvers :=  sed 's/ko$$/o/'  /home/jacky/rockchip/lubancat/modules/platform_driver_irq/modules.order | scripts/mod/modpost       -o /home/jacky/rockchip/lubancat/modules/platform_driver_irq/Module.symvers -e -i Module.symvers -T - 

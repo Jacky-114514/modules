@@ -1,1 +1,0 @@
-cmd_/home/jacky/rockchip/lubancat/modules/communication/mod_a/modules.order := {   echo /home/jacky/rockchip/lubancat/modules/communication/mod_a/mod_a.ko; :; } > /home/jacky/rockchip/lubancat/modules/communication/mod_a/modules.order

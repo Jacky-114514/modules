@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/76_device/modules.order := {   echo /home/jacky/rockchip/lubancat/modules/76_device/my_device.ko; :; } > /home/jacky/rockchip/lubancat/modules/76_device/modules.order

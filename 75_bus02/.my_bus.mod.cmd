@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/75_bus02/my_bus.mod := printf '%s\n'   my_bus.o | awk '!x[$$0]++ { print("/home/jacky/rockchip/lubancat/modules/75_bus02/"$$0) }' > /home/jacky/rockchip/lubancat/modules/75_bus02/my_bus.mod

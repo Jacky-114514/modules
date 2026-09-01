@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/79_uevent_ops/uevent_ops.mod := printf '%s\n'   uevent_ops.o | awk '!x[$$0]++ { print("/home/jacky/rockchip/lubancat/modules/79_uevent_ops/"$$0) }' > /home/jacky/rockchip/lubancat/modules/79_uevent_ops/uevent_ops.mod

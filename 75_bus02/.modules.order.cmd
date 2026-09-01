@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/75_bus02/modules.order := {   echo /home/jacky/rockchip/lubancat/modules/75_bus02/my_bus.ko; :; } > /home/jacky/rockchip/lubancat/modules/75_bus02/modules.order

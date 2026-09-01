@@ -1,0 +1,96 @@
+#include <linux/module.h> 
+#include <linux/kernel.h> 
+#include <linux/init.h>   
+#include <linux/slab.h>
+#include <linux/configfs.h>
+
+static struct config_group test_group;
+
+struct myitem {
+    struct config_item item;
+    // Add any additional fields for your item here
+};
+
+void my_item_release(struct config_item *item) {
+    struct myitem *my_item = container_of(item, struct myitem, item);
+
+    kfree(my_item);
+
+    printk("%s\n", __func__);
+}
+
+static struct configfs_item_operations my_item_ops = {
+    .release = my_item_release,
+};
+static const struct config_item_type mygroup_item_type = {
+    .ct_owner = THIS_MODULE,
+    .ct_item_ops = &my_item_ops, // Define your item operations if needed
+};
+
+struct config_item *test_make_item(struct config_group *group, const char *name) {
+    struct myitem *new_item;
+
+    printk("%s\n", __func__);
+
+    new_item = kzalloc(sizeof(*new_item), GFP_KERNEL);
+    if (!new_item)
+        return ERR_PTR(-ENOMEM);
+
+    config_item_init_type_name(&new_item->item, name, &mygroup_item_type);
+
+    return &new_item->item;
+}
+
+void my_group_delete_item(struct config_group *group, struct config_item *item) {
+    config_item_put(item);
+    printk("%s\n", __func__);
+}
+
+struct configfs_group_operations test_group_ops = {
+    .make_item = test_make_item,
+    .drop_item = my_group_delete_item,
+};
+
+static const struct config_item_type test_configfs_item_type = {
+    .ct_owner = THIS_MODULE,
+    .ct_group_ops = &test_group_ops,
+};
+
+static const struct config_item_type configfs_item_type = {
+    .ct_owner = THIS_MODULE,
+    .ct_group_ops = NULL,
+};
+
+static struct configfs_subsystem configfs_subsys = {
+    .su_group = {
+        .cg_item = {
+            .ci_namebuf = "my_configfs_system",
+            .ci_type = &configfs_item_type,
+        }
+    }
+};
+
+static int __init configfs_group_init(void)
+{
+    config_group_init(&configfs_subsys.su_group);
+
+    configfs_register_subsystem(&configfs_subsys);
+
+    config_group_init_type_name(&test_group, "test_group", &test_configfs_item_type);
+    configfs_register_group(&configfs_subsys.su_group, &test_group);
+
+
+    return 0;   
+}
+
+static void __exit configfs_group_exit(void)
+{
+    configfs_unregister_subsystem(&configfs_subsys);
+}
+
+module_init(configfs_group_init);
+module_exit(configfs_group_exit);
+
+MODULE_LICENSE("GPL");
+MODULE_AUTHOR("Your Name");
+MODULE_DESCRIPTION("A simple ConfigFS group kernel module");

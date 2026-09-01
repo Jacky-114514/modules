@@ -1,1 +1,0 @@
-cmd_/home/jacky/rockchip/lubancat/modules/CDEV/file.mod := printf '%s\n'   file.o | awk '!x[$$0]++ { print("/home/jacky/rockchip/lubancat/modules/CDEV/"$$0) }' > /home/jacky/rockchip/lubancat/modules/CDEV/file.mod

@@ -1,1 +1,0 @@
-cmd_/home/jacky/rockchip/lubancat/modules/helloworld/helloworld.mod := printf '%s\n'   helloworld.o | awk '!x[$$0]++ { print("/home/jacky/rockchip/lubancat/modules/helloworld/"$$0) }' > /home/jacky/rockchip/lubancat/modules/helloworld/helloworld.mod

@@ -1,1 +1,0 @@
-cmd_/home/jacky/rockchip/lubancat/modules/dts_device/modules.order := {   echo /home/jacky/rockchip/lubancat/modules/dts_device/dts_device.ko; :; } > /home/jacky/rockchip/lubancat/modules/dts_device/modules.order

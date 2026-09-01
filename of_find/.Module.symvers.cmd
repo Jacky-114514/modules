@@ -1,1 +1,0 @@
-cmd_/home/jacky/rockchip/lubancat/modules/of_find/Module.symvers :=  sed 's/ko$$/o/'  /home/jacky/rockchip/lubancat/modules/of_find/modules.order | scripts/mod/modpost       -o /home/jacky/rockchip/lubancat/modules/of_find/Module.symvers -e -i Module.symvers -T - 

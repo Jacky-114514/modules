@@ -1,1 +1,0 @@
-cmd_/home/jacky/rockchip/lubancat/modules/helloworld/helloworld.ko := aarch64-none-linux-gnu-ld -r -EL  -maarch64elf -z noexecstack --build-id=sha1  -T scripts/module.lds -o /home/jacky/rockchip/lubancat/modules/helloworld/helloworld.ko /home/jacky/rockchip/lubancat/modules/helloworld/helloworld.o /home/jacky/rockchip/lubancat/modules/helloworld/helloworld.mod.o;  true

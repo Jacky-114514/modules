@@ -1,1 +1,0 @@
-cmd_/home/jacky/rockchip/lubancat/modules/communication/mod_a/mod_a.mod := printf '%s\n'   mod_a.o | awk '!x[$$0]++ { print("/home/jacky/rockchip/lubancat/modules/communication/mod_a/"$$0) }' > /home/jacky/rockchip/lubancat/modules/communication/mod_a/mod_a.mod
