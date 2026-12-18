@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/94_ds18b20/module/modules.order := {   echo /home/jacky/rockchip/lubancat/modules/94_ds18b20/module/ds18b20.ko; :; } > /home/jacky/rockchip/lubancat/modules/94_ds18b20/module/modules.order

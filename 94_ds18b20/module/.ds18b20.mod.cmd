@@ -1,0 +1,1 @@
+cmd_/home/jacky/rockchip/lubancat/modules/94_ds18b20/module/ds18b20.mod := printf '%s\n'   ds18b20.o | awk '!x[$$0]++ { print("/home/jacky/rockchip/lubancat/modules/94_ds18b20/module/"$$0) }' > /home/jacky/rockchip/lubancat/modules/94_ds18b20/module/ds18b20.mod
