@@ -1,0 +1,1 @@
+cmd_/home/jacky/modules/72_attr03/make_kobj_attr.mod := printf '%s\n'   make_kobj_attr.o | awk '!x[$$0]++ { print("/home/jacky/modules/72_attr03/"$$0) }' > /home/jacky/modules/72_attr03/make_kobj_attr.mod

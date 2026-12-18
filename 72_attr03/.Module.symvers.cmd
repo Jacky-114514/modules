@@ -1,0 +1,1 @@
+cmd_/home/jacky/modules/72_attr03/Module.symvers :=  sed 's/ko$$/o/'  /home/jacky/modules/72_attr03/modules.order | scripts/mod/modpost       -o /home/jacky/modules/72_attr03/Module.symvers -e -i Module.symvers -T - 
